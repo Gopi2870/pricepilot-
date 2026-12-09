@@ -69,3 +69,32 @@ export interface ProductInsights {
   value_score: ValueScore | null;
   trend: PriceTrend;
 }
+
+export interface ForecastDataQuality {
+  raw_count: number;
+  clean_count: number;
+  missing_days_filled: number;
+  outliers_clipped: number;
+  coverage_ratio: number;
+  is_sufficient_for_ml: boolean;
+  warnings: string[];
+}
+
+export interface AdvancedForecast {
+  product_id: string;
+  product_slug: string;
+  product_title: string;
+  horizon_days: number;
+  predicted_price: string;
+  lower_bound: string;
+  upper_bound: string;
+  confidence_score: number;
+  recommendation_action: string;
+  explanation: string;
+  algorithm: string;
+  model_version: string;
+  daily_trajectory: number[];
+  data_quality: ForecastDataQuality;
+  seasonal_strength: number;
+  feature_importances: Record<string, number>;
+}

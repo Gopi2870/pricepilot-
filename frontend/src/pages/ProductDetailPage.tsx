@@ -34,6 +34,12 @@ export function ProductDetailPage() {
     enabled: Boolean(slug),
   });
 
+  const { data: advancedForecast } = useQuery({
+    queryKey: ["forecasting", "predict", slug],
+    queryFn: () => intelligenceService.getAdvancedForecast(slug, 14),
+    enabled: Boolean(slug),
+  });
+
   const wishlistMutation = useMutation({
     mutationFn: (variantId: string) => trackingService.addWishlistItem(variantId),
     onSuccess: () => setFeedback("Saved to your wishlist."),
@@ -298,6 +304,12 @@ export function ProductDetailPage() {
               <p className="mt-1 text-sm text-slate-700 dark:text-slate-200">
                 {forecast.explanation}
               </p>
+              {advancedForecast ? (
+                <p className="mt-2 text-xs text-slate-500 dark:text-slate-400">
+                  Ensemble model: {advancedForecast.algorithm} ({advancedForecast.data_quality.clean_count} days analyzed,{" "}
+                  {Math.round(advancedForecast.seasonal_strength * 100)}% seasonality)
+                </p>
+              ) : null}
             </div>
           </CardContent>
         </Card>
