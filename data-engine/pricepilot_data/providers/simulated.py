@@ -129,7 +129,12 @@ class SimulatedCatalogProvider(RetailProvider):
                 stock_label="In stock (Simulated)",
                 product_url="https://walmart.example.com/macbook-air-m3",
                 image_url=None,
-                specs={"chip": "M3", "ram_gb": 16, "storage_gb": 256, "display": "13.6 Liquid Retina"},
+                specs={
+                    "chip": "M3",
+                    "ram_gb": 16,
+                    "storage_gb": 256,
+                    "display": "13.6 Liquid Retina",
+                },
                 attributes={"color": "Midnight", "ram": "16GB", "storage": "256GB"},
                 observed_at=now,
                 source_attribution="simulated-dev-feed",
