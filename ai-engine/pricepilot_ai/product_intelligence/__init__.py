@@ -27,6 +27,10 @@ from pricepilot_ai.product_intelligence.similarity import (
     token_jaccard_similarity,
 )
 from pricepilot_ai.product_intelligence.spec_extractor import extract_specifications
+from pricepilot_ai.product_intelligence.trend_analyzer import (
+    PriceTrendSummary,
+    analyze_price_trend,
+)
 from pricepilot_ai.product_intelligence.value_scorer import (
     ValueScoreResult,
     compute_value_score,
@@ -40,11 +44,13 @@ from pricepilot_ai.product_intelligence.variant_resolution import (
 __all__ = [
     "ComparableProduct",
     "ComparisonMatrix",
+    "PriceTrendSummary",
     "ProductIdentity",
     "SimilarityBreakdown",
     "SpecRow",
     "ValueScoreResult",
     "VariantCompatibility",
+    "analyze_price_trend",
     "attribute_similarity",
     "build_comparison_matrix",
     "canonicalize_brand",
