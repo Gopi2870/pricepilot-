@@ -33,3 +33,4 @@
 | 15 | #29 | Price trend analysis (moving averages, volatility, slope) | Merged | 1 new passed | 2026-12-09 |
 | 15 | #30 | Product intelligence API & ProductDetailPage insights UI | Merged | 49 backend + 9 frontend | 2026-12-09 |
 | 16 | #31 | Historical price data preparation & quality diagnostics | Merged | 3 new passed | 2026-12-09 |
+| 16 | #32 | Time-series feature engineering (lags, rolling, cyclical) | Merged | 2 new passed | 2026-12-09 |
