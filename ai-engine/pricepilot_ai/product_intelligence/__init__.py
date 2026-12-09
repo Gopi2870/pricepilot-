@@ -1,5 +1,11 @@
 """Product Intelligence Engine for identification, normalization, matching, and scoring."""
 
+from pricepilot_ai.product_intelligence.comparison import (
+    ComparableProduct,
+    ComparisonMatrix,
+    SpecRow,
+    build_comparison_matrix,
+)
 from pricepilot_ai.product_intelligence.identification import (
     ProductIdentity,
     extract_asin,
@@ -28,10 +34,14 @@ from pricepilot_ai.product_intelligence.variant_resolution import (
 )
 
 __all__ = [
+    "ComparableProduct",
+    "ComparisonMatrix",
     "ProductIdentity",
     "SimilarityBreakdown",
+    "SpecRow",
     "VariantCompatibility",
     "attribute_similarity",
+    "build_comparison_matrix",
     "canonicalize_brand",
     "char_ngram_cosine",
     "compute_product_similarity",
