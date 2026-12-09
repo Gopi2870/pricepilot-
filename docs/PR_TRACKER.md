@@ -1,0 +1,25 @@
+# PricePilot Pull Request Tracker
+
+| Phase | PR Number | Feature | Status | Tests | Merge Date |
+|---|---:|---|---|---|---|
+| 2 | #1 | Core SQLAlchemy 2.0 domain models & Alembic migration | Merged | 5 backend passed | 2026-12-09 |
+| 2 | #2 | Auth security primitives, user repos & RBAC | Merged | 11 backend passed | 2026-12-09 |
+| 2 | #3 | Auth, profile & account recovery API endpoints | Merged | 13 backend passed | 2026-12-09 |
+| 3 | #4 | Frontend design system, layouts & auth pages | Merged | 4 frontend passed | 2026-12-09 |
+| 4 | #5 | Data-engine provider ingestion & simulated sync | Merged | 16 backend passed | 2026-12-09 |
+| 4 | #6 | Product discovery & multi-store comparison API | Merged | 17 backend passed | 2026-12-09 |
+| 4 | #7 | Explore, Product Detail, Price History & Compare UI | Merged | 5 frontend passed | 2026-12-09 |
+| 5 | #8 | Price alerts, wishlists & notifications API | Merged | 18 backend passed | 2026-12-09 |
+| 5 | #9 | Alerts, wishlists & notifications UI | Merged | 6 frontend passed | 2026-12-09 |
+| 6 | #10 | AI forecasting ensemble & discount intelligence | Merged | 21 backend passed | 2026-12-09 |
+| 6 | #11 | Verified Deals & AI Price Forecast UI | Merged | 7 frontend passed | 2026-12-09 |
+| 7 | #12 | Hybrid recommender & conversational assistant API | Merged | 23 backend passed | 2026-12-09 |
+| 7 | #13 | AI Shopping Assistant chat UI | Merged | 8 frontend passed | 2026-12-09 |
+| 9 | #14 | Premium subscriptions & affiliate attribution | Merged | 24 backend passed | 2026-12-09 |
+| 10 | #15 | Protected Admin Console API & audit logs | Merged | 25 backend passed | 2026-12-09 |
+| 10 | #16 | Pricing/Pro page & Admin Console UI | Merged | 9 frontend passed | 2026-12-09 |
+| 11 | #17 | Security headers, rate limiting & /metrics | Merged | 27 backend passed | 2026-12-09 |
+| 12 | #18 | AWS Terraform IaC, prod Docker & Prometheus/Grafana | Merged | 28 backend passed | 2026-12-09 |
+| 13 | #19 | API, Security, Testing & Deployment documentation | Merged | CI verified | 2026-12-09 |
+| 14 | #20 | BestBuy, eBay, affiliate CSV adapters & variant matcher | Merged | 32 backend passed | 2026-12-09 |
+| 15 | #21 | Product identification, GTIN validation & fingerprinting | In Progress | Pending | — |
