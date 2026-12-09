@@ -1,10 +1,30 @@
+import { useQuery } from "@tanstack/react-query";
 import { Bell, Heart, TrendingDown } from "lucide-react";
 import { Link } from "react-router-dom";
 import { Badge, Button, Card, CardContent, CardHeader, CardTitle } from "@/components/ui";
+import { trackingService } from "@/services/trackingService";
 import { useAuthStore } from "@/stores/authStore";
 
 export function DashboardPage() {
   const user = useAuthStore((s) => s.user);
+
+  const { data: alerts = [] } = useQuery({
+    queryKey: ["tracking", "alerts"],
+    queryFn: () => trackingService.listAlerts(),
+    enabled: Boolean(user),
+  });
+
+  const { data: wishlist } = useQuery({
+    queryKey: ["tracking", "wishlist"],
+    queryFn: () => trackingService.getWishlist(),
+    enabled: Boolean(user),
+  });
+
+  const { data: notifications = [] } = useQuery({
+    queryKey: ["tracking", "notifications"],
+    queryFn: () => trackingService.listNotifications(),
+    enabled: Boolean(user),
+  });
 
   if (!user) {
     return (
@@ -26,6 +46,8 @@ export function DashboardPage() {
       </div>
     );
   }
+
+  const unreadCount = notifications.filter((n) => !n.is_read).length;
 
   return (
     <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6">
@@ -55,10 +77,10 @@ export function DashboardPage() {
             </CardTitle>
           </CardHeader>
           <CardContent>
-            <p className="text-3xl font-bold text-slate-900 dark:text-white">0</p>
-            <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
-              You haven&apos;t set any target prices yet.
-            </p>
+            <p className="text-3xl font-bold text-slate-900 dark:text-white">{alerts.length}</p>
+            <Link to="/alerts" className="mt-2 inline-block text-sm font-medium text-emerald-600 hover:underline">
+              Manage alerts →
+            </Link>
           </CardContent>
         </Card>
 
@@ -70,10 +92,12 @@ export function DashboardPage() {
             </CardTitle>
           </CardHeader>
           <CardContent>
-            <p className="text-3xl font-bold text-slate-900 dark:text-white">0</p>
-            <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
-              Save products while browsing to compare price drops later.
+            <p className="text-3xl font-bold text-slate-900 dark:text-white">
+              {wishlist?.items.length ?? 0}
             </p>
+            <Link to="/alerts" className="mt-2 inline-block text-sm font-medium text-emerald-600 hover:underline">
+              View wishlist →
+            </Link>
           </CardContent>
         </Card>
 
@@ -81,13 +105,13 @@ export function DashboardPage() {
           <CardHeader>
             <CardTitle className="flex items-center gap-2">
               <TrendingDown className="h-4 w-4 text-emerald-600" />
-              Estimated Savings
+              Unread Notifications
             </CardTitle>
           </CardHeader>
           <CardContent>
-            <p className="text-3xl font-bold text-slate-900 dark:text-white">$0.00</p>
+            <p className="text-3xl font-bold text-slate-900 dark:text-white">{unreadCount}</p>
             <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
-              We&apos;ll calculate savings as you track offers across stores.
+              {unreadCount > 0 ? "You have new price-drop updates." : "You're all caught up."}
             </p>
           </CardContent>
         </Card>

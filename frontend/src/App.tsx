@@ -3,6 +3,7 @@ import { BrowserRouter, Link, Route, Routes } from "react-router-dom";
 import { AdminLayout } from "@/layouts/AdminLayout";
 import { ConsumerLayout } from "@/layouts/ConsumerLayout";
 import { AdminDashboardPage } from "@/pages/AdminDashboardPage";
+import { AlertsPage } from "@/pages/AlertsPage";
 import { ComparePage } from "@/pages/ComparePage";
 import { DashboardPage } from "@/pages/DashboardPage";
 import { ExplorePage } from "@/pages/ExplorePage";
@@ -47,15 +48,7 @@ export function App() {
                 />
               }
             />
-            <Route
-              path="/alerts"
-              element={
-                <UpcomingSection
-                  title="Price Alerts"
-                  description="Target-price tracking and instant drop notifications are coming in Phase 5."
-                />
-              }
-            />
+            <Route path="/alerts" element={<AlertsPage />} />
           </Route>
 
           <Route path="/admin" element={<AdminLayout />}>
