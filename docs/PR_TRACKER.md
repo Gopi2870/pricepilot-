@@ -25,4 +25,5 @@
 | 15 | #21 | Product identification, GTIN validation & fingerprinting | Merged | 3 new + 32 regression | 2026-12-09 |
 | 15 | #22 | Product normalization, brand aliases & unit standardization | Merged | 6 new+id passed | 2026-12-09 |
 | 15 | #23 | Product similarity matching (Jaccard, n-gram, attributes) | Merged | 8 phase15 passed | 2026-12-09 |
-| 15 | #24 | Variant attribute extraction & compatibility scoring | In Progress | Pending | — |
+| 15 | #24 | Variant attribute extraction & compatibility scoring | Merged | 2 new passed | 2026-12-09 |
+| 15 | #25 | Structured specification extraction | In Progress | Pending | — |
