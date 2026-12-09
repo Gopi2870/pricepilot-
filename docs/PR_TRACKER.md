@@ -38,3 +38,4 @@
 | 16 | #34 | Random Forest forecaster & tree-spread uncertainty | Merged | 2 new passed | 2026-12-09 |
 | 16 | #35 | Gradient boosted / XGBoost forecaster & quantile bands | Merged | 2 new passed | 2026-12-09 |
 | 16 | #36 | Seasonal decomposition, Ridge AR & ensemble combiner | Merged | 2 new passed | 2026-12-09 |
+| 16 | #37 | Walk-forward backtesting & regression metrics | Merged | 2 new passed | 2026-12-09 |
