@@ -2,13 +2,13 @@
 
 ## Current Status
 
-- **Active Phase**: Phase 13 — Documentation & Quality Engineering (Transitioning to Phase 14: Real Product Data Providers)
-- **Last Completed Task**: Merged PR #18 (AWS Terraform IaC, production Docker Compose/Nginx, Prometheus/Grafana monitoring, backup/deploy scripts, and `/api/v1/system/health/deep`).
-- **Next Task**: Merge PR #19 (Documentation & Quality Engineering reports), then implement Phase 14 real retail provider adapters, GTIN/MPN variant matching, and provider health monitoring.
+- **Active Phase**: Phase 16 — AI Price Prediction Engine (10-PR Cycle: PRs #31–#40)
+- **Last Completed Task**: Merged PR #30 (`feature/phase15-intelligence-api-ui`), completing all 10 PRs (#21–#30) of Phase 15 (Product Intelligence Engine).
+- **Next Task**: Implement PR #31 (Historical Price Data Preparation & Quality Diagnostics).
 
 ## Metrics Snapshot
 
-- **Merged GitHub Pull Requests**: 18 (PR #19 open)
-- **Backend Automated Tests**: 28 passed (`pytest -v backend`)
+- **Merged GitHub Pull Requests**: 30
+- **Backend Automated Tests**: 49 passed (`pytest -v backend`)
 - **Frontend Automated Tests**: 9 passed across 8 test files (`vitest run`)
-- **Meaningful Non-Blank LOC**: 10,839+ across 174+ files (measured via `scripts/count_loc.py`)
+- **Meaningful Non-Blank LOC**: 12,973 across 210 files (measured via `scripts/count_loc.py`)
