@@ -22,4 +22,5 @@
 | 12 | #18 | AWS Terraform IaC, prod Docker & Prometheus/Grafana | Merged | 28 backend passed | 2026-12-09 |
 | 13 | #19 | API, Security, Testing & Deployment documentation | Merged | CI verified | 2026-12-09 |
 | 14 | #20 | BestBuy, eBay, affiliate CSV adapters & variant matcher | Merged | 32 backend passed | 2026-12-09 |
-| 15 | #21 | Product identification, GTIN validation & fingerprinting | In Progress | Pending | — |
+| 15 | #21 | Product identification, GTIN validation & fingerprinting | Merged | 3 new + 32 regression | 2026-12-09 |
+| 15 | #22 | Product normalization, brand aliases & unit standardization | In Progress | Pending | — |
