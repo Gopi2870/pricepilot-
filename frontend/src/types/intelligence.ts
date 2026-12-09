@@ -38,3 +38,34 @@ export interface RankedDeal {
   verdict: string;
   is_simulated: boolean;
 }
+
+export interface ValueScore {
+  overall_score: number;
+  price_competitiveness: number;
+  historical_low_proximity: number;
+  store_trust_component: number;
+  review_component: number;
+  tier: string;
+  explanation: string;
+}
+
+export interface PriceTrend {
+  direction: string;
+  ma_7d: string | null;
+  ma_30d: string | null;
+  ma_90d: string | null;
+  volatility_percent: number;
+  slope_per_observation: number;
+  support_low: string | null;
+  resistance_high: string | null;
+  summary: string;
+}
+
+export interface ProductInsights {
+  product_slug: string;
+  canonical_title: string;
+  model_numbers: string[];
+  extracted_specs: Record<string, unknown>;
+  value_score: ValueScore | null;
+  trend: PriceTrend;
+}

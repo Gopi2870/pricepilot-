@@ -28,6 +28,12 @@ export function ProductDetailPage() {
     enabled: Boolean(slug),
   });
 
+  const { data: insights } = useQuery({
+    queryKey: ["product-intelligence", "insights", slug],
+    queryFn: () => intelligenceService.getProductInsights(slug),
+    enabled: Boolean(slug),
+  });
+
   const wishlistMutation = useMutation({
     mutationFn: (variantId: string) => trackingService.addWishlistItem(variantId),
     onSuccess: () => setFeedback("Saved to your wishlist."),
@@ -291,6 +297,47 @@ export function ProductDetailPage() {
               <p className="text-xs text-slate-500 dark:text-slate-400">Purchase timing advice</p>
               <p className="mt-1 text-sm text-slate-700 dark:text-slate-200">
                 {forecast.explanation}
+              </p>
+            </div>
+          </CardContent>
+        </Card>
+      ) : null}
+
+      {insights ? (
+        <Card className="mt-6">
+          <CardHeader className="flex flex-wrap items-center justify-between gap-2">
+            <CardTitle>Value Score &amp; Price Trend</CardTitle>
+            {insights.value_score ? (
+              <Badge variant={insights.value_score.overall_score >= 65 ? "success" : "neutral"}>
+                Value {insights.value_score.overall_score}/100 ({insights.value_score.tier})
+              </Badge>
+            ) : null}
+          </CardHeader>
+          <CardContent className="grid gap-6 md:grid-cols-3">
+            <div>
+              <p className="text-xs text-slate-500 dark:text-slate-400">Trend direction</p>
+              <p className="text-lg font-semibold capitalize text-slate-900 dark:text-white">
+                {insights.trend.direction.replaceAll("_", " ")}
+              </p>
+              <p className="mt-1 text-xs text-slate-600 dark:text-slate-300">
+                {insights.trend.summary}
+              </p>
+            </div>
+            <div>
+              <p className="text-xs text-slate-500 dark:text-slate-400">Moving averages</p>
+              <p className="mt-1 text-sm text-slate-800 dark:text-slate-200">
+                7d: {insights.trend.ma_7d ? `$${insights.trend.ma_7d}` : "—"} · 30d:{" "}
+                {insights.trend.ma_30d ? `$${insights.trend.ma_30d}` : "—"}
+              </p>
+              <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">
+                Volatility: {insights.trend.volatility_percent}%
+              </p>
+            </div>
+            <div>
+              <p className="text-xs text-slate-500 dark:text-slate-400">Value assessment</p>
+              <p className="mt-1 text-sm text-slate-700 dark:text-slate-200">
+                {insights.value_score?.explanation ??
+                  "Value scoring requires an active in-stock offer."}
               </p>
             </div>
           </CardContent>
