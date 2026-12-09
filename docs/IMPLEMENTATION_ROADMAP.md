@@ -1,6 +1,6 @@
 # PricePilot Implementation Roadmap
 
-## Completed Milestones (PRs #1 – #18)
+## Completed Milestones (PRs #1 – #30)
 
 - [x] **Phase 1: Repository Initialization and Architecture** — Monorepo, CI/CD, Docker, LOC counter.
 - [x] **Phase 2: Database, Backend Foundation, and Authentication** — 28 ORM models, Alembic, JWT + refresh rotation, RBAC, audit logs.
@@ -13,13 +13,13 @@
 - [x] **Phase 10: Administration and Analytics** — Protected `/admin/*` APIs & console views (Users, Stores, AI Models, Audit Logs).
 - [x] **Phase 11: Security & Observability** — Security headers, request IDs, rate limiting, `/metrics`, `/system/health/deep`.
 - [x] **Phase 12: Infrastructure and Production Observability** — AWS Terraform IaC, production Docker Compose, Nginx, Prometheus, Grafana, backup/deploy scripts.
-
-## Active & Upcoming Phases (14–19+)
-
 - [x] **Phase 13: Documentation & Quality Engineering** — API, Security, Testing, Deployment docs, and live progress/LOC reports.
-- [ ] **Phase 14: Real Product Data Providers** — Provider adapters (Amazon PA-API, BestBuy, eBay, Walmart), variant GTIN/MPN matching, provider health monitoring.
-- [ ] **Phase 15: Product Intelligence Engine** — Product identification, similarity matching, spec extraction, best-value ranking.
-- [ ] **Phase 16: AI Price Prediction Engine** — XGBoost, seasonal decomposition, retraining pipelines, model evaluation dashboards.
-- [ ] **Phase 17: AI Shopping Assistant** — Multi-turn context, spec comparison tables, source citations.
-- [ ] **Phase 18: Recommendation Engine** — Collaborative filtering, user preference profiling, budget optimization, evaluation metrics.
-- [ ] **Phase 19: Monetization** — Stripe webhook verification, subscription lifecycle management, usage quotas, revenue analytics.
+- [x] **Phase 14: Real Product Data Providers** — Provider adapters (BestBuy, eBay, affiliate CSV), variant GTIN/MPN matching, provider health monitoring.
+- [x] **Phase 15: Product Intelligence Engine** — 10/10 PRs merged (#21–#30): identification, normalization, similarity, variant resolution, spec extraction, cross-store mapping, comparison matrix, value scoring, trend analysis, and insights UI.
+
+## Active & Upcoming Phases (16–19)
+
+- [ ] **Phase 16: AI Price Prediction Engine** *(Active: PRs #31–#40)* — Historical data prep, feature engineering, baselines, RF, XGBoost/GBT, seasonal decomposition, evaluation, confidence intervals, retraining pipeline, production APIs & UI.
+- [ ] **Phase 17: AI Shopping Assistant** *(PRs #41–#50)* — Multi-turn context, spec comparison tables, source citations.
+- [ ] **Phase 18: Recommendation Engine** *(PRs #51–#60)* — Collaborative filtering, user preference profiling, budget optimization, evaluation metrics.
+- [ ] **Phase 19: Monetization and Affiliate Engine** *(PRs #61–#70)* — Stripe webhook verification, subscription lifecycle management, usage quotas, revenue analytics.
