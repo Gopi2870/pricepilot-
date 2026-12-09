@@ -6,6 +6,7 @@ import { PriceHistoryChart } from "@/components/catalog/PriceHistoryChart";
 import { ProductCard } from "@/components/catalog/ProductCard";
 import { Badge, Button, Card, CardContent, CardHeader, CardTitle, Input } from "@/components/ui";
 import { catalogService } from "@/services/catalogService";
+import { intelligenceService } from "@/services/intelligenceService";
 import { trackingService } from "@/services/trackingService";
 import { useAuthStore } from "@/stores/authStore";
 
@@ -18,6 +19,12 @@ export function ProductDetailPage() {
   const { data: product, isLoading, isError } = useQuery({
     queryKey: ["catalog", "product", slug],
     queryFn: () => catalogService.getProductDetail(slug),
+    enabled: Boolean(slug),
+  });
+
+  const { data: forecast } = useQuery({
+    queryKey: ["intelligence", "forecast", slug],
+    queryFn: () => intelligenceService.getProductForecast(slug, 14),
     enabled: Boolean(slug),
   });
 
@@ -237,6 +244,58 @@ export function ProductDetailPage() {
           ) : null}
         </CardContent>
       </Card>
+
+      {forecast ? (
+        <Card className="mt-6">
+          <CardHeader className="flex flex-wrap items-center justify-between gap-2">
+            <CardTitle>AI Price Forecast &amp; Deal Check ({forecast.horizon_days}-day)</CardTitle>
+            <Badge
+              variant={
+                forecast.recommendation_action === "buy_now"
+                  ? "success"
+                  : forecast.recommendation_action === "wait"
+                    ? "warning"
+                    : "neutral"
+              }
+            >
+              {forecast.recommendation_action === "buy_now"
+                ? "Good time to buy"
+                : forecast.recommendation_action === "wait"
+                  ? "Consider waiting"
+                  : "Steady pricing"}
+            </Badge>
+          </CardHeader>
+          <CardContent className="grid gap-6 md:grid-cols-3">
+            <div>
+              <p className="text-xs text-slate-500 dark:text-slate-400">
+                Predicted price ({forecast.horizon_days} days)
+              </p>
+              <p className="text-2xl font-bold text-slate-900 dark:text-white">
+                ${forecast.predicted_price}
+              </p>
+              <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">
+                Expected range: ${forecast.lower_bound} – ${forecast.upper_bound} (
+                {Math.round(forecast.confidence_score * 100)}% confidence)
+              </p>
+            </div>
+            <div>
+              <p className="text-xs text-slate-500 dark:text-slate-400">Genuine deal score</p>
+              <p className="text-2xl font-bold text-emerald-600 dark:text-emerald-400">
+                {forecast.discount_assessment.genuine_score}/100
+              </p>
+              <p className="mt-1 text-xs text-slate-600 dark:text-slate-300">
+                {forecast.discount_assessment.verdict}
+              </p>
+            </div>
+            <div>
+              <p className="text-xs text-slate-500 dark:text-slate-400">Purchase timing advice</p>
+              <p className="mt-1 text-sm text-slate-700 dark:text-slate-200">
+                {forecast.explanation}
+              </p>
+            </div>
+          </CardContent>
+        </Card>
+      ) : null}
 
       <Card className="mt-6">
         <CardHeader>
