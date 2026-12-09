@@ -28,4 +28,5 @@
 | 15 | #24 | Variant attribute extraction & compatibility scoring | Merged | 2 new passed | 2026-12-09 |
 | 15 | #25 | Structured specification extraction | Merged | 2 new passed | 2026-12-09 |
 | 15 | #26 | Cross-store mapping & variant resolution service | Merged | 1 integration passed | 2026-12-09 |
-| 15 | #27 | Side-by-side comparison matrix & spec diffing | In Progress | Pending | — |
+| 15 | #27 | Side-by-side comparison matrix & spec diffing | Merged | 1 new passed | 2026-12-09 |
+| 15 | #28 | Multi-factor best-value scoring engine | In Progress | Pending | — |
