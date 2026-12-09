@@ -1,18 +1,38 @@
-import { useQuery } from "@tanstack/react-query";
-import { ArrowLeft, ExternalLink, ShieldCheck } from "lucide-react";
+import { useMutation, useQuery } from "@tanstack/react-query";
+import { ArrowLeft, BellPlus, ExternalLink, Heart, ShieldCheck } from "lucide-react";
+import { useState, type FormEvent } from "react";
 import { Link, useParams } from "react-router-dom";
 import { PriceHistoryChart } from "@/components/catalog/PriceHistoryChart";
 import { ProductCard } from "@/components/catalog/ProductCard";
-import { Badge, Button, Card, CardContent, CardHeader, CardTitle } from "@/components/ui";
+import { Badge, Button, Card, CardContent, CardHeader, CardTitle, Input } from "@/components/ui";
 import { catalogService } from "@/services/catalogService";
+import { trackingService } from "@/services/trackingService";
+import { useAuthStore } from "@/stores/authStore";
 
 export function ProductDetailPage() {
   const { slug = "" } = useParams();
+  const user = useAuthStore((s) => s.user);
+  const [targetPrice, setTargetPrice] = useState("");
+  const [feedback, setFeedback] = useState<string | null>(null);
 
   const { data: product, isLoading, isError } = useQuery({
     queryKey: ["catalog", "product", slug],
     queryFn: () => catalogService.getProductDetail(slug),
     enabled: Boolean(slug),
+  });
+
+  const wishlistMutation = useMutation({
+    mutationFn: (variantId: string) => trackingService.addWishlistItem(variantId),
+    onSuccess: () => setFeedback("Saved to your wishlist."),
+  });
+
+  const alertMutation = useMutation({
+    mutationFn: ({ variantId, price }: { variantId: string; price: string }) =>
+      trackingService.createAlert({ variant_id: variantId, target_price: price }),
+    onSuccess: () => {
+      setTargetPrice("");
+      setFeedback("All done! We've set your price alert.");
+    },
   });
 
   if (isLoading) {
@@ -38,6 +58,12 @@ export function ProductDetailPage() {
   }
 
   const primaryVariant = product.variants[0];
+
+  function handleAlertSubmit(event: FormEvent) {
+    event.preventDefault();
+    if (!primaryVariant || !targetPrice.trim()) return;
+    alertMutation.mutate({ variantId: primaryVariant.id, price: targetPrice.trim() });
+  }
 
   return (
     <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6">
@@ -159,6 +185,58 @@ export function ProductDetailPage() {
           </CardContent>
         </Card>
       </div>
+
+      <Card className="mt-6">
+        <CardHeader>
+          <CardTitle>Track this product</CardTitle>
+        </CardHeader>
+        <CardContent>
+          {!user ? (
+            <p className="text-sm text-slate-600 dark:text-slate-300">
+              <Link to="/login" className="font-medium text-emerald-600 hover:underline">
+                Sign in
+              </Link>{" "}
+              to save this product to your wishlist or set a target-price alert.
+            </p>
+          ) : !primaryVariant ? (
+            <p className="text-sm text-slate-500">No trackable variant available yet.</p>
+          ) : (
+            <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+              <form onSubmit={handleAlertSubmit} className="flex flex-1 flex-wrap items-end gap-3">
+                <div className="w-48">
+                  <Input
+                    label="Target price ($)"
+                    type="number"
+                    step="0.01"
+                    min="1"
+                    required
+                    value={targetPrice}
+                    onChange={(e) => setTargetPrice(e.target.value)}
+                    placeholder={product.lowest_current_price ?? "299.00"}
+                  />
+                </div>
+                <Button type="submit" isLoading={alertMutation.isPending}>
+                  <BellPlus className="h-4 w-4" />
+                  Set price alert
+                </Button>
+              </form>
+              <Button
+                variant="secondary"
+                isLoading={wishlistMutation.isPending}
+                onClick={() => wishlistMutation.mutate(primaryVariant.id)}
+              >
+                <Heart className="h-4 w-4" />
+                Save to wishlist
+              </Button>
+            </div>
+          )}
+          {feedback ? (
+            <p className="mt-3 text-sm font-medium text-emerald-600 dark:text-emerald-400">
+              {feedback}
+            </p>
+          ) : null}
+        </CardContent>
+      </Card>
 
       <Card className="mt-6">
         <CardHeader>
