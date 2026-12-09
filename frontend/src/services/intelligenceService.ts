@@ -1,5 +1,5 @@
 import { apiRequest } from "@/services/apiClient";
-import type { PriceForecast, RankedDeal } from "@/types/intelligence";
+import type { PriceForecast, ProductInsights, RankedDeal } from "@/types/intelligence";
 
 export const intelligenceService = {
   getProductForecast(slug: string, horizonDays = 14): Promise<PriceForecast> {
@@ -10,5 +10,11 @@ export const intelligenceService = {
 
   listVerifiedDeals(): Promise<RankedDeal[]> {
     return apiRequest<RankedDeal[]>("/intelligence/deals");
+  },
+
+  getProductInsights(slug: string): Promise<ProductInsights> {
+    return apiRequest<ProductInsights>(
+      `/product-intelligence/products/${encodeURIComponent(slug)}/insights`
+    );
   },
 };
