@@ -20,18 +20,26 @@ from pricepilot_ai.product_intelligence.similarity import (
     compute_product_similarity,
     token_jaccard_similarity,
 )
+from pricepilot_ai.product_intelligence.variant_resolution import (
+    VariantCompatibility,
+    extract_variant_attributes,
+    score_variant_compatibility,
+)
 
 __all__ = [
     "ProductIdentity",
     "SimilarityBreakdown",
+    "VariantCompatibility",
     "attribute_similarity",
     "canonicalize_brand",
     "char_ngram_cosine",
     "compute_product_similarity",
     "extract_asin",
     "extract_model_numbers",
+    "extract_variant_attributes",
     "identify_product",
     "normalize_product_title",
+    "score_variant_compatibility",
     "standardize_units",
     "strip_marketing_noise",
     "token_jaccard_similarity",
