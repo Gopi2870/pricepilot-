@@ -3,9 +3,12 @@ import { BrowserRouter, Link, Route, Routes } from "react-router-dom";
 import { AdminLayout } from "@/layouts/AdminLayout";
 import { ConsumerLayout } from "@/layouts/ConsumerLayout";
 import { AdminDashboardPage } from "@/pages/AdminDashboardPage";
+import { ComparePage } from "@/pages/ComparePage";
 import { DashboardPage } from "@/pages/DashboardPage";
+import { ExplorePage } from "@/pages/ExplorePage";
 import { HomePage } from "@/pages/HomePage";
 import { LoginPage } from "@/pages/LoginPage";
+import { ProductDetailPage } from "@/pages/ProductDetailPage";
 import { RegisterPage } from "@/pages/RegisterPage";
 
 const queryClient = new QueryClient();
@@ -32,15 +35,9 @@ export function App() {
             <Route path="/login" element={<LoginPage />} />
             <Route path="/register" element={<RegisterPage />} />
             <Route path="/dashboard" element={<DashboardPage />} />
-            <Route
-              path="/explore"
-              element={
-                <UpcomingSection
-                  title="Product Discovery"
-                  description="Search, category browsing, brand filters, and multi-store comparison are coming in Phase 4."
-                />
-              }
-            />
+            <Route path="/explore" element={<ExplorePage />} />
+            <Route path="/products/:slug" element={<ProductDetailPage />} />
+            <Route path="/compare" element={<ComparePage />} />
             <Route
               path="/deals"
               element={
