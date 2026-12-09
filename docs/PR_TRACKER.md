@@ -40,3 +40,4 @@
 | 16 | #36 | Seasonal decomposition, Ridge AR & ensemble combiner | Merged | 2 new passed | 2026-12-09 |
 | 16 | #37 | Walk-forward backtesting & regression metrics | Merged | 2 new passed | 2026-12-09 |
 | 16 | #38 | Prediction confidence calibration & buy-timing advice | Merged | 3 new passed | 2026-12-09 |
+| 16 | #39 | Model versioning & automated retraining pipeline | Merged | 2 new passed | 2026-12-09 |
