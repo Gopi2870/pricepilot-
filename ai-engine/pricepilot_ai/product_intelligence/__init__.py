@@ -13,15 +13,27 @@ from pricepilot_ai.product_intelligence.normalization import (
     standardize_units,
     strip_marketing_noise,
 )
+from pricepilot_ai.product_intelligence.similarity import (
+    SimilarityBreakdown,
+    attribute_similarity,
+    char_ngram_cosine,
+    compute_product_similarity,
+    token_jaccard_similarity,
+)
 
 __all__ = [
     "ProductIdentity",
+    "SimilarityBreakdown",
+    "attribute_similarity",
     "canonicalize_brand",
+    "char_ngram_cosine",
+    "compute_product_similarity",
     "extract_asin",
     "extract_model_numbers",
     "identify_product",
     "normalize_product_title",
     "standardize_units",
     "strip_marketing_noise",
+    "token_jaccard_similarity",
     "validate_gtin",
 ]
