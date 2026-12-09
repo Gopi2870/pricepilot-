@@ -6,6 +6,7 @@ import { AdminDashboardPage } from "@/pages/AdminDashboardPage";
 import { AlertsPage } from "@/pages/AlertsPage";
 import { ComparePage } from "@/pages/ComparePage";
 import { DashboardPage } from "@/pages/DashboardPage";
+import { DealsPage } from "@/pages/DealsPage";
 import { ExplorePage } from "@/pages/ExplorePage";
 import { HomePage } from "@/pages/HomePage";
 import { LoginPage } from "@/pages/LoginPage";
@@ -39,15 +40,7 @@ export function App() {
             <Route path="/explore" element={<ExplorePage />} />
             <Route path="/products/:slug" element={<ProductDetailPage />} />
             <Route path="/compare" element={<ComparePage />} />
-            <Route
-              path="/deals"
-              element={
-                <UpcomingSection
-                  title="Verified Deals"
-                  description="Genuine discount verification and historical price checks are coming in Phase 6."
-                />
-              }
-            />
+            <Route path="/deals" element={<DealsPage />} />
             <Route path="/alerts" element={<AlertsPage />} />
           </Route>
 
