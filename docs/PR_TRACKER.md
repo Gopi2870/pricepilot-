@@ -36,3 +36,4 @@
 | 16 | #32 | Time-series feature engineering (lags, rolling, cyclical) | Merged | 2 new passed | 2026-12-09 |
 | 16 | #33 | Baseline forecasting models (naive, MA, seasonal, Holt) | Merged | 2 new passed | 2026-12-09 |
 | 16 | #34 | Random Forest forecaster & tree-spread uncertainty | Merged | 2 new passed | 2026-12-09 |
+| 16 | #35 | Gradient boosted / XGBoost forecaster & quantile bands | Merged | 2 new passed | 2026-12-09 |
