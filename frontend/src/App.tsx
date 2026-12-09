@@ -2,6 +2,10 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Link, Route, Routes } from "react-router-dom";
 import { AdminLayout } from "@/layouts/AdminLayout";
 import { ConsumerLayout } from "@/layouts/ConsumerLayout";
+import { AdminAuditLogsPage } from "@/pages/admin/AdminAuditLogsPage";
+import { AdminModelsPage } from "@/pages/admin/AdminModelsPage";
+import { AdminStoresPage } from "@/pages/admin/AdminStoresPage";
+import { AdminUsersPage } from "@/pages/admin/AdminUsersPage";
 import { AdminDashboardPage } from "@/pages/AdminDashboardPage";
 import { AlertsPage } from "@/pages/AlertsPage";
 import { AssistantPage } from "@/pages/AssistantPage";
@@ -11,6 +15,7 @@ import { DealsPage } from "@/pages/DealsPage";
 import { ExplorePage } from "@/pages/ExplorePage";
 import { HomePage } from "@/pages/HomePage";
 import { LoginPage } from "@/pages/LoginPage";
+import { PricingPage } from "@/pages/PricingPage";
 import { ProductDetailPage } from "@/pages/ProductDetailPage";
 import { RegisterPage } from "@/pages/RegisterPage";
 
@@ -44,16 +49,21 @@ export function App() {
             <Route path="/deals" element={<DealsPage />} />
             <Route path="/alerts" element={<AlertsPage />} />
             <Route path="/assistant" element={<AssistantPage />} />
+            <Route path="/pricing" element={<PricingPage />} />
           </Route>
 
           <Route path="/admin" element={<AdminLayout />}>
             <Route index element={<AdminDashboardPage />} />
+            <Route path="users" element={<AdminUsersPage />} />
+            <Route path="stores" element={<AdminStoresPage />} />
+            <Route path="models" element={<AdminModelsPage />} />
+            <Route path="audit" element={<AdminAuditLogsPage />} />
             <Route
-              path="*"
+              path="products"
               element={
                 <UpcomingSection
-                  title="Admin Module"
-                  description="Detailed admin management views are being built in Phase 10."
+                  title="Catalog Management"
+                  description="Use Explore -> Sync dev catalog or provider ingestion pipelines to manage catalog items."
                 />
               }
             />
