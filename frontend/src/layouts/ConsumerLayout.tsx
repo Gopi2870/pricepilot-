@@ -1,4 +1,4 @@
-import { Bell, Compass, LogOut, ShieldCheck, Tag } from "lucide-react";
+import { Bell, Bot, Compass, LogOut, ShieldCheck, Tag } from "lucide-react";
 import { Link, NavLink, Outlet, useNavigate } from "react-router-dom";
 import { Button, ThemeToggle } from "@/components/ui";
 import { authService } from "@/services/authService";
@@ -50,6 +50,10 @@ export function ConsumerLayout() {
               <NavLink to="/alerts" className={navLinkClass}>
                 <Bell className="h-4 w-4" />
                 Price Alerts
+              </NavLink>
+              <NavLink to="/assistant" className={navLinkClass}>
+                <Bot className="h-4 w-4" />
+                Assistant
               </NavLink>
             </nav>
           </div>
