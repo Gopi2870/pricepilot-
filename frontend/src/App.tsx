@@ -4,6 +4,7 @@ import { AdminLayout } from "@/layouts/AdminLayout";
 import { ConsumerLayout } from "@/layouts/ConsumerLayout";
 import { AdminDashboardPage } from "@/pages/AdminDashboardPage";
 import { AlertsPage } from "@/pages/AlertsPage";
+import { AssistantPage } from "@/pages/AssistantPage";
 import { ComparePage } from "@/pages/ComparePage";
 import { DashboardPage } from "@/pages/DashboardPage";
 import { DealsPage } from "@/pages/DealsPage";
@@ -42,6 +43,7 @@ export function App() {
             <Route path="/compare" element={<ComparePage />} />
             <Route path="/deals" element={<DealsPage />} />
             <Route path="/alerts" element={<AlertsPage />} />
+            <Route path="/assistant" element={<AssistantPage />} />
           </Route>
 
           <Route path="/admin" element={<AdminLayout />}>
