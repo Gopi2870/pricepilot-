@@ -1,0 +1,13 @@
+[project]
+name = "pricepilot-ai"
+version = "0.1.0"
+description = "PricePilot AI/ML forecasting, discount intelligence, recommendations, and shopping assistant"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.0.0,<3.0.0",
+    "scikit-learn>=1.5.0,<2.0.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["pricepilot_ai*"]
