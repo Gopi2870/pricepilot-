@@ -1,0 +1,10 @@
+[project]
+name = "pricepilot-data"
+version = "0.1.0"
+description = "PricePilot retail data ingestion, normalization, and validation engine"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["pricepilot_data*"]
