@@ -1,0 +1,29 @@
+groups:
+  - name: pricepilot-service-alerts
+    rules:
+      - alert: PricePilotBackendDown
+        expr: up{job="pricepilot-backend"} == 0
+        for: 1m
+        labels:
+          severity: critical
+        annotations:
+          summary: "PricePilot backend API is unreachable"
+          description: "Prometheus cannot scrape /metrics from backend:8000 for more than 1 minute."
+
+      - alert: PricePilotHigh5xxRate
+        expr: sum(rate(pricepilot_http_requests_total{status=~"5.."}[5m])) > 0.05
+        for: 3m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Elevated HTTP 5xx error rate on PricePilot API"
+          description: "5xx error rate exceeded 0.05 req/s over the last 5 minutes."
+
+      - alert: PricePilotHighLatency
+        expr: max(pricepilot_http_request_duration_ms_avg) > 800
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Elevated average API latency (> 800 ms)"
+          description: "One or more endpoints averaged over 800 ms for 5 minutes."
