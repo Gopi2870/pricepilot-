@@ -1,0 +1,1 @@
+"""PricePilot backend application package."""
