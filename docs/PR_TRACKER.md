@@ -93,3 +93,4 @@
 | 21 | #89 | Admin Revenue, Affiliate & Subscription Console | Merged | 1 new Vitest passed | 2026-12-10 |
 | 21 | #90 | 404 recovery & full Phase 21 regression verification | Merged | Full frontend & backend suite green | 2026-12-10 |
 | 22 | #91 | Phase 22 plan & Phase 21 completion metrics | Merged | Docs & LOC verified | 2026-12-10 |
+| 22 | #92 | Authorized coupon & promo code validation engine | Merged | 1 new passed | 2026-12-10 |
