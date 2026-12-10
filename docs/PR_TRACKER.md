@@ -97,3 +97,4 @@
 | 22 | #93 | Suspicious price inflation & fake-discount detector | Merged | 2 new passed | 2026-12-10 |
 | 22 | #94 | Regional shipping & tax landed-cost estimator | Merged | 1 new passed | 2026-12-10 |
 | 22 | #95 | Seller trust & fulfillment reliability scorer | Merged | 1 new passed | 2026-12-10 |
+| 22 | #96 | Composite deal ranking & expiration-aware scorer | Merged | 1 new passed | 2026-12-10 |
