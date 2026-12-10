@@ -78,3 +78,4 @@
 | 20 | #74 | Multi-currency & landed-price normalizer | Merged | 2 new passed | 2026-12-10 |
 | 20 | #75 | Data quality gates & anomaly checks | Merged | 2 new passed | 2026-12-10 |
 | 20 | #76 | Dead-letter queue & replay processor | Merged | 1 new passed | 2026-12-10 |
+| 20 | #77 | Staged ETL pipeline (parse -> normalize -> validate -> DLQ) | Merged | 1 new passed | 2026-12-10 |
