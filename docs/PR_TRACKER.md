@@ -73,3 +73,4 @@
 | 19 | #69 | SaaS (MRR/ARR/churn) & affiliate (EPC/GMV) analytics | Merged | 1 new passed | 2026-12-10 |
 | 19 | #70 | Production monetization, webhook & affiliate link APIs | Merged | Full regression passed | 2026-12-10 |
 | 20 | #71 | Ingestion job contracts & watermark scheduler | Merged | 2 new passed | 2026-12-10 |
+| 20 | #72 | Token-bucket rate limiter & circuit breaker | Merged | 2 new passed | 2026-12-10 |
