@@ -80,3 +80,4 @@
 | 20 | #76 | Dead-letter queue & replay processor | Merged | 1 new passed | 2026-12-10 |
 | 20 | #77 | Staged ETL pipeline (parse -> normalize -> validate -> DLQ) | Merged | 1 new passed | 2026-12-10 |
 | 20 | #78 | Partitioned price snapshot storage & retention | Merged | 1 new passed | 2026-12-10 |
+| 20 | #79 | Pipeline freshness SLA & health monitor | Merged | 1 new passed | 2026-12-10 |
