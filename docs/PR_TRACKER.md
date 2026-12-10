@@ -100,3 +100,4 @@
 | 22 | #96 | Composite deal ranking & expiration-aware scorer | Merged | 1 new passed | 2026-12-10 |
 | 22 | #97 | Weekly price-drop & wishlist digest builder | Merged | 2 new passed | 2026-12-10 |
 | 22 | #98 | Automated config hygiene & secret pattern scanner | Merged | 1 new passed | 2026-12-10 |
+| 22 | #99 | Deal intelligence & landed-cost FastAPI endpoints | Merged | 1 new passed | 2026-12-10 |
