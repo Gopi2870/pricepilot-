@@ -2,13 +2,13 @@
 
 ## Current Status
 
-- **Active Phase**: Phase 18 — Recommendation Engine (10-PR Cycle: PRs #51–#60)
-- **Last Completed Task**: Merged PR #50 (`feature/phase17-assistant-integration-ui`), completing all 10 PRs (#41–#50) of Phase 17 (AI Shopping Assistant).
-- **Next Task**: Implement PR #51 (User Preference Profiling).
+- **Active Phase**: Phase 19 — Monetization and Affiliate Engine (10-PR Cycle: PRs #61–#70)
+- **Last Completed Task**: Merged PR #60 (`feature/phase18-production-integration`), completing all 10 PRs (#51–#60) of Phase 18 (Recommendation Engine).
+- **Next Task**: Implement PR #61 (Subscription & Entitlement Architecture).
 
 ## Metrics Snapshot
 
-- **Merged GitHub Pull Requests**: 50
-- **Backend Automated Tests**: 86 passed (`pytest -v backend`)
+- **Merged GitHub Pull Requests**: 60
+- **Backend Automated Tests**: 99 passed (`pytest -v backend`)
 - **Frontend Automated Tests**: 9 passed across 8 test files (`vitest run`)
-- **Meaningful Non-Blank LOC**: 16,654 across 254 files (measured via `scripts/count_loc.py`)
+- **Meaningful Non-Blank LOC**: 18,289 across 276 files (measured via `scripts/count_loc.py`)

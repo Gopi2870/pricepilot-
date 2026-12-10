@@ -62,3 +62,4 @@
 | 18 | #58 | Feedback collection, CTR tracking & profile updates | Merged | 1 new passed | 2026-12-10 |
 | 18 | #59 | Offline recommendation evaluation (Precision/NDCG/MRR) | Merged | 2 new passed | 2026-12-10 |
 | 18 | #60 | Production recommendation feed, bundle & feedback APIs | Merged | Full regression passed | 2026-12-10 |
+| 19 | #61 | Subscription entitlement & usage quota architecture | Merged | 2 new passed | 2026-12-10 |
