@@ -11,6 +11,7 @@ from app.api.v1.forecasting import router as forecasting_router
 from app.api.v1.intelligence import router as intelligence_router
 from app.api.v1.product_intelligence import router as product_intelligence_router
 from app.api.v1.providers import router as providers_router
+from app.api.v1.recommendations import router as recommendations_router
 from app.api.v1.system import router as system_router
 from app.api.v1.tracking import router as tracking_router
 
@@ -24,6 +25,7 @@ api_v1_router.include_router(forecasting_router)
 api_v1_router.include_router(intelligence_router)
 api_v1_router.include_router(product_intelligence_router)
 api_v1_router.include_router(providers_router)
+api_v1_router.include_router(recommendations_router)
 api_v1_router.include_router(system_router)
 api_v1_router.include_router(tracking_router)
 
