@@ -67,3 +67,4 @@
 | 19 | #63 | Payment provider protocol & Stripe test adapter | Merged | 1 new passed | 2026-12-10 |
 | 19 | #64 | Webhook HMAC verification & idempotent dispatch | Merged | 2 new passed | 2026-12-10 |
 | 19 | #65 | Subscription lifecycle state machine & DB persistence | Merged | 1 new passed | 2026-12-10 |
+| 19 | #66 | Affiliate network adapters & commission schedules | Merged | 1 new passed | 2026-12-10 |
