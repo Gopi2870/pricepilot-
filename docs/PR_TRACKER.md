@@ -44,3 +44,4 @@
 | 16 | #40 | Production prediction APIs & forecast insights UI | Merged | Full regression passed | 2026-12-09 |
 | 17 | #41 | Shopping agent architecture & session contracts | Merged | 1 new passed | 2026-12-10 |
 | 17 | #42 | Natural-language understanding & intent/entity parser | Merged | 2 new passed | 2026-12-10 |
+| 17 | #43 | Budget range, k-suffix & discount constraint parser | Merged | 2 new passed | 2026-12-10 |
