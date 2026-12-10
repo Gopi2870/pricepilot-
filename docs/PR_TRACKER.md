@@ -49,3 +49,4 @@
 | 17 | #45 | Conversational comparison reasoning & trade-off summary | Merged | 2 new passed | 2026-12-10 |
 | 17 | #46 | Price intelligence & buy/wait timing advisor | Merged | 2 new passed | 2026-12-10 |
 | 17 | #47 | Context-aware multi-turn conversation memory | Merged | 1 new passed | 2026-12-10 |
+| 17 | #48 | Explainable recommendations & grounded citations | Merged | 1 new passed | 2026-12-10 |
