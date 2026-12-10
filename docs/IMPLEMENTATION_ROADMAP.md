@@ -1,6 +1,6 @@
 # PricePilot Implementation Roadmap
 
-## Completed Milestones (PRs #1 – #30)
+## Completed Milestones (PRs #1 – #40)
 
 - [x] **Phase 1: Repository Initialization and Architecture** — Monorepo, CI/CD, Docker, LOC counter.
 - [x] **Phase 2: Database, Backend Foundation, and Authentication** — 28 ORM models, Alembic, JWT + refresh rotation, RBAC, audit logs.
@@ -17,9 +17,10 @@
 - [x] **Phase 14: Real Product Data Providers** — Provider adapters (BestBuy, eBay, affiliate CSV), variant GTIN/MPN matching, provider health monitoring.
 - [x] **Phase 15: Product Intelligence Engine** — 10/10 PRs merged (#21–#30): identification, normalization, similarity, variant resolution, spec extraction, cross-store mapping, comparison matrix, value scoring, trend analysis, and insights UI.
 
-## Active & Upcoming Phases (16–19)
+- [x] **Phase 16: AI Price Prediction Engine** — 10/10 PRs merged (#31–#40): historical data prep, feature engineering, baselines, RF, XGBoost/GBT, seasonal decomposition, walk-forward evaluation, confidence calibration, retraining pipeline, and prediction APIs/UI.
 
-- [ ] **Phase 16: AI Price Prediction Engine** *(Active: PRs #31–#40)* — Historical data prep, feature engineering, baselines, RF, XGBoost/GBT, seasonal decomposition, evaluation, confidence intervals, retraining pipeline, production APIs & UI.
-- [ ] **Phase 17: AI Shopping Assistant** *(PRs #41–#50)* — Multi-turn context, spec comparison tables, source citations.
+## Active & Upcoming Phases (17–19)
+
+- [ ] **Phase 17: AI Shopping Assistant** *(Active: PRs #41–#50)* — Agent architecture, NLU, budget extraction, catalog search integration, comparison reasoning, price intelligence integration, multi-turn memory, citations, safety validation, and full assistant UI.
 - [ ] **Phase 18: Recommendation Engine** *(PRs #51–#60)* — Collaborative filtering, user preference profiling, budget optimization, evaluation metrics.
 - [ ] **Phase 19: Monetization and Affiliate Engine** *(PRs #61–#70)* — Stripe webhook verification, subscription lifecycle management, usage quotas, revenue analytics.
