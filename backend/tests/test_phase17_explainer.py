@@ -50,7 +50,7 @@ def test_build_explainable_citations_and_follow_up_prompts() -> None:
     )
     assert len(explained) == 2
     assert explained[0].citation.store_name == "BestBuy"
-    assert "within your $350.00 budget" in explained[0].reasons
+    assert "within your $350 budget" in explained[0].reasons
     assert "Sony preference" in explained[0].summary_line
 
     prompts = suggest_follow_up_prompts(nlu, candidates)

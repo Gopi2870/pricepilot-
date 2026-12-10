@@ -20,6 +20,7 @@ const SUGGESTED_PROMPTS = [
 ];
 
 export function AssistantPage() {
+  const [sessionId] = useState(() => `web-${Date.now()}`);
   const [input, setInput] = useState("");
   const [messages, setMessages] = useState<ChatMessage[]>([
     {
@@ -30,7 +31,7 @@ export function AssistantPage() {
   ]);
 
   const chatMutation = useMutation({
-    mutationFn: (text: string) => assistantService.chat(text),
+    mutationFn: (text: string) => assistantService.chat(text, sessionId),
     onSuccess: (data) => {
       setMessages((prev) => [
         ...prev,
@@ -131,6 +132,21 @@ export function AssistantPage() {
                           {rec.reason}
                         </p>
                       </div>
+                    ))}
+                  </div>
+                ) : null}
+
+                {msg.response?.follow_up_prompts && msg.response.follow_up_prompts.length > 0 ? (
+                  <div className="mt-2 flex flex-wrap gap-1.5">
+                    {msg.response.follow_up_prompts.map((prompt) => (
+                      <button
+                        key={prompt}
+                        type="button"
+                        onClick={() => sendPrompt(prompt)}
+                        className="rounded-full border border-emerald-200 bg-emerald-50 px-2.5 py-1 text-xs font-medium text-emerald-700 transition hover:bg-emerald-100 dark:border-emerald-800 dark:bg-emerald-950 dark:text-emerald-300"
+                      >
+                        {prompt}
+                      </button>
                     ))}
                   </div>
                 ) : null}

@@ -47,7 +47,7 @@ def _parse_amount(raw: str, k_suffix: str | None) -> Decimal:
     value = Decimal(cleaned)
     if k_suffix:
         value = value * Decimal("1000")
-    return value.quantize(Decimal("0.01"))
+    return value
 
 
 def extract_budget_constraints(message: str) -> BudgetConstraints:
