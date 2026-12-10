@@ -17,6 +17,7 @@ import { HomePage } from "@/pages/HomePage";
 import { LoginPage } from "@/pages/LoginPage";
 import { PricingPage } from "@/pages/PricingPage";
 import { ProductDetailPage } from "@/pages/ProductDetailPage";
+import { RecommendationsPage } from "@/pages/RecommendationsPage";
 import { RegisterPage } from "@/pages/RegisterPage";
 
 const queryClient = new QueryClient();
@@ -49,6 +50,7 @@ export function App() {
             <Route path="/deals" element={<DealsPage />} />
             <Route path="/alerts" element={<AlertsPage />} />
             <Route path="/assistant" element={<AssistantPage />} />
+            <Route path="/recommendations" element={<RecommendationsPage />} />
             <Route path="/pricing" element={<PricingPage />} />
           </Route>
 
