@@ -4,6 +4,7 @@ import { AdminLayout } from "@/layouts/AdminLayout";
 import { ConsumerLayout } from "@/layouts/ConsumerLayout";
 import { AdminAuditLogsPage } from "@/pages/admin/AdminAuditLogsPage";
 import { AdminModelsPage } from "@/pages/admin/AdminModelsPage";
+import { AdminPipelinesPage } from "@/pages/admin/AdminPipelinesPage";
 import { AdminStoresPage } from "@/pages/admin/AdminStoresPage";
 import { AdminUsersPage } from "@/pages/admin/AdminUsersPage";
 import { AdminDashboardPage } from "@/pages/AdminDashboardPage";
@@ -61,6 +62,7 @@ export function App() {
             <Route path="users" element={<AdminUsersPage />} />
             <Route path="stores" element={<AdminStoresPage />} />
             <Route path="models" element={<AdminModelsPage />} />
+            <Route path="pipelines" element={<AdminPipelinesPage />} />
             <Route path="audit" element={<AdminAuditLogsPage />} />
             <Route
               path="products"

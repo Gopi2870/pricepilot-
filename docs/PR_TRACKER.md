@@ -89,3 +89,4 @@
 | 21 | #85 | Multi-store Comparison Matrix & Value Score UI | Merged | 2 new Vitest passed | 2026-12-10 |
 | 21 | #86 | Enhanced Wishlist & Price Alert Rule Editor | Merged | 2 new Vitest passed | 2026-12-10 |
 | 21 | #87 | User Profile & Notification Preferences Page | Merged | 2 new Vitest passed | 2026-12-10 |
+| 21 | #88 | Admin Data Pipelines, Freshness SLA & DLQ Console | Merged | 1 new Vitest passed | 2026-12-10 |
