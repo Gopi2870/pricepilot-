@@ -56,3 +56,4 @@
 | 18 | #52 | Product feature embeddings & cosine similarity index | Merged | 1 new passed | 2026-12-10 |
 | 18 | #53 | Content-based filtering with user affinity & embeddings | Merged | 1 new passed | 2026-12-10 |
 | 18 | #54 | Item-item collaborative filtering & cold-start fallback | Merged | 1 new passed | 2026-12-10 |
+| 18 | #55 | Adaptive hybrid recommendation engine | Merged | 1 new passed | 2026-12-10 |
