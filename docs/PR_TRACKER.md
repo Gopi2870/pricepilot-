@@ -76,3 +76,4 @@
 | 20 | #72 | Token-bucket rate limiter & circuit breaker | Merged | 2 new passed | 2026-12-10 |
 | 20 | #73 | Streaming CSV/JSON/NDJSON feed parser & quarantine | Merged | 2 new passed | 2026-12-10 |
 | 20 | #74 | Multi-currency & landed-price normalizer | Merged | 2 new passed | 2026-12-10 |
+| 20 | #75 | Data quality gates & anomaly checks | Merged | 2 new passed | 2026-12-10 |
