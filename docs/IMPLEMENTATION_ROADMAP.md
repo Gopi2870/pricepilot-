@@ -25,6 +25,8 @@
 
 - [x] **Phase 19: Monetization and Affiliate Engine** — 10/10 PRs merged (#61–#70): entitlements, plan catalog, payment provider adapter, webhook verification, subscription lifecycle, affiliate adapters, link manager, click attribution, revenue analytics, and production APIs.
 
-## Active Phase (20)
+- [x] **Phase 20: Data Engineering & Ingestion Pipelines** — 10/10 PRs merged (#71–#80): watermark scheduler, token-bucket rate limiter, streaming feed parser, multi-currency normalizer, data quality gates, DLQ, staged ETL pipeline, snapshot store, freshness monitor, and pipeline APIs.
 
-- [ ] **Phase 20: Data Engineering & Ingestion Pipelines** *(Active: PRs #71–#80)* — Watermark scheduler, token-bucket rate limiter, streaming feed parser, multi-currency normalizer, data quality gates, DLQ, staged ETL pipeline, snapshot store, freshness monitor, and pipeline APIs.
+## Active Phase (21)
+
+- [ ] **Phase 21: Frontend Intelligence Dashboards, User & Admin Experience** *(Active: PRs #81–#90)* — Typed intelligence API client, personalized recommendations & budget optimizer UI, AI forecast confidence chart, comparison matrix, alert rule editor, user profile, admin pipelines & revenue consoles, and full regression.
