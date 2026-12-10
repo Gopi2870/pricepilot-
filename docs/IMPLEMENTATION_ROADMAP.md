@@ -1,6 +1,6 @@
 # PricePilot Implementation Roadmap
 
-## Completed Milestones (PRs #1 – #60)
+## Completed Milestones (PRs #1 – #70)
 
 - [x] **Phase 1: Repository Initialization and Architecture** — Monorepo, CI/CD, Docker, LOC counter.
 - [x] **Phase 2: Database, Backend Foundation, and Authentication** — 28 ORM models, Alembic, JWT + refresh rotation, RBAC, audit logs.
@@ -23,6 +23,8 @@
 
 - [x] **Phase 18: Recommendation Engine** — 10/10 PRs merged (#51–#60): user preference profiling, product embeddings, content-based & collaborative filtering, adaptive hybrid blending, knapsack budget optimization, MMR re-ranking, feedback loop, offline evaluation metrics, and production APIs.
 
-## Active Phase (19)
+- [x] **Phase 19: Monetization and Affiliate Engine** — 10/10 PRs merged (#61–#70): entitlements, plan catalog, payment provider adapter, webhook verification, subscription lifecycle, affiliate adapters, link manager, click attribution, revenue analytics, and production APIs.
 
-- [ ] **Phase 19: Monetization and Affiliate Engine** *(Active: PRs #61–#70)* — Entitlements, plan catalog, payment provider adapter, webhook verification, subscription lifecycle, affiliate adapters, link manager, click attribution, revenue analytics, and production APIs.
+## Active Phase (20)
+
+- [ ] **Phase 20: Data Engineering & Ingestion Pipelines** *(Active: PRs #71–#80)* — Watermark scheduler, token-bucket rate limiter, streaming feed parser, multi-currency normalizer, data quality gates, DLQ, staged ETL pipeline, snapshot store, freshness monitor, and pipeline APIs.
