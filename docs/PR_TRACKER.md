@@ -83,3 +83,4 @@
 | 20 | #79 | Pipeline freshness SLA & health monitor | Merged | 1 new passed | 2026-12-10 |
 | 20 | #80 | Data pipeline backend APIs & integration tests | Merged | 1 new passed (all suite green) | 2026-12-10 |
 | 21 | #81 | Phase 21 plan & Phase 20 completion metrics | Merged | Docs & LOC verified | 2026-12-10 |
+| 21 | #82 | Typed frontend intelligence & pipeline API client | Merged | 2 new Vitest passed | 2026-12-10 |
