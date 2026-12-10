@@ -86,3 +86,4 @@
 | 21 | #82 | Typed frontend intelligence & pipeline API client | Merged | 2 new Vitest passed | 2026-12-10 |
 | 21 | #83 | Personalized Recommendations & Budget Optimizer UI | Merged | 1 new Vitest passed | 2026-12-10 |
 | 21 | #84 | AI Price Forecast & Confidence Band widget | Merged | 2 new Vitest passed | 2026-12-10 |
+| 21 | #85 | Multi-store Comparison Matrix & Value Score UI | Merged | 2 new Vitest passed | 2026-12-10 |
