@@ -17,6 +17,7 @@ import { HomePage } from "@/pages/HomePage";
 import { LoginPage } from "@/pages/LoginPage";
 import { PricingPage } from "@/pages/PricingPage";
 import { ProductDetailPage } from "@/pages/ProductDetailPage";
+import { ProfilePage } from "@/pages/ProfilePage";
 import { RecommendationsPage } from "@/pages/RecommendationsPage";
 import { RegisterPage } from "@/pages/RegisterPage";
 
@@ -51,6 +52,7 @@ export function App() {
             <Route path="/alerts" element={<AlertsPage />} />
             <Route path="/assistant" element={<AssistantPage />} />
             <Route path="/recommendations" element={<RecommendationsPage />} />
+            <Route path="/profile" element={<ProfilePage />} />
             <Route path="/pricing" element={<PricingPage />} />
           </Route>
 
