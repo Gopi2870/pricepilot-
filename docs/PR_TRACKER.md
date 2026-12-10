@@ -74,3 +74,4 @@
 | 19 | #70 | Production monetization, webhook & affiliate link APIs | Merged | Full regression passed | 2026-12-10 |
 | 20 | #71 | Ingestion job contracts & watermark scheduler | Merged | 2 new passed | 2026-12-10 |
 | 20 | #72 | Token-bucket rate limiter & circuit breaker | Merged | 2 new passed | 2026-12-10 |
+| 20 | #73 | Streaming CSV/JSON/NDJSON feed parser & quarantine | Merged | 2 new passed | 2026-12-10 |
