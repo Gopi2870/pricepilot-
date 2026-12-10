@@ -71,3 +71,4 @@
 | 19 | #67 | Affiliate link manager, URL sanitizer & signing | Merged | 2 new passed | 2026-12-10 |
 | 19 | #68 | Click throttling & 30-day conversion attribution | Merged | 2 new passed | 2026-12-10 |
 | 19 | #69 | SaaS (MRR/ARR/churn) & affiliate (EPC/GMV) analytics | Merged | 1 new passed | 2026-12-10 |
+| 19 | #70 | Production monetization, webhook & affiliate link APIs | Merged | Full regression passed | 2026-12-10 |
