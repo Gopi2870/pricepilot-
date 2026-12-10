@@ -7,7 +7,9 @@ from decimal import Decimal
 from typing import Annotated
 
 from fastapi import APIRouter, Depends, Query
-from pricepilot_ai import CandidateProduct, generate_shopping_reply, recommend_products
+from pricepilot_ai import CandidateProduct, recommend_products
+from pricepilot_ai.shopping_agent.memory import ConversationMemoryStore
+from pricepilot_ai.shopping_agent.orchestrator import run_conversational_agent
 from sqlalchemy import select
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy.orm import selectinload
@@ -21,10 +23,12 @@ from app.models.user import User
 from app.schemas.assistant import (
     AssistantChatRequest,
     AssistantChatResponse,
+    ProductCitationOut,
     RecommendationOut,
 )
 
 router = APIRouter(prefix="/assistant", tags=["assistant"])
+_memory_store = ConversationMemoryStore(max_sessions=500)
 
 
 async def _load_candidates(session: AsyncSession) -> list[CandidateProduct]:
@@ -121,13 +125,20 @@ async def chat_with_assistant(
     payload: AssistantChatRequest,
     session: Annotated[AsyncSession, Depends(get_db_session)],
 ) -> AssistantChatResponse:
-    """Answer a natural-language shopping question with budget-aware recommendations."""
+    """Answer a natural-language shopping question with multi-turn context and citations."""
     candidates = await _load_candidates(session)
-    reply = generate_shopping_reply(payload.message, candidates)
+    result = run_conversational_agent(
+        payload.message,
+        candidates,
+        session_id=payload.session_id,
+        memory_store=_memory_store,
+    )
+    resp = result.response
     return AssistantChatResponse(
-        message=reply.message,
-        parsed_budget=reply.parsed_budget,
-        intent=reply.intent,
+        session_id=resp.session_id,
+        message=resp.message,
+        parsed_budget=resp.parsed_budget,
+        intent=resp.intent,
         recommendations=[
             RecommendationOut(
                 product_id=r.product_id,
@@ -138,6 +149,20 @@ async def chat_with_assistant(
                 strategy=r.strategy,
                 reason=r.reason,
             )
-            for r in reply.recommendations
+            for r in resp.recommendations
         ],
+        citations=[
+            ProductCitationOut(
+                product_id=c.product_id,
+                slug=c.slug,
+                title=c.title,
+                price=c.price,
+                store_name=c.store_name,
+                reason=c.reason,
+            )
+            for c in resp.citations
+        ],
+        follow_up_prompts=resp.follow_up_prompts,
+        comparison_summary=result.comparison_summary,
+        grounded=resp.grounded,
     )

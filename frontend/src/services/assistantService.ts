@@ -2,10 +2,10 @@ import { apiRequest } from "@/services/apiClient";
 import type { AssistantChatResponse, RecommendationItem } from "@/types/assistant";
 
 export const assistantService = {
-  chat(message: string): Promise<AssistantChatResponse> {
+  chat(message: string, sessionId = "web-session"): Promise<AssistantChatResponse> {
     return apiRequest<AssistantChatResponse>("/assistant/chat", {
       method: "POST",
-      body: JSON.stringify({ message }),
+      body: JSON.stringify({ message, session_id: sessionId }),
     });
   },
 
