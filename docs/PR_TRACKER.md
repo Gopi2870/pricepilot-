@@ -55,3 +55,4 @@
 | 18 | #51 | User preference profiling & affinity scoring | Merged | 2 new passed | 2026-12-10 |
 | 18 | #52 | Product feature embeddings & cosine similarity index | Merged | 1 new passed | 2026-12-10 |
 | 18 | #53 | Content-based filtering with user affinity & embeddings | Merged | 1 new passed | 2026-12-10 |
+| 18 | #54 | Item-item collaborative filtering & cold-start fallback | Merged | 1 new passed | 2026-12-10 |
