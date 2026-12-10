@@ -95,3 +95,4 @@
 | 22 | #91 | Phase 22 plan & Phase 21 completion metrics | Merged | Docs & LOC verified | 2026-12-10 |
 | 22 | #92 | Authorized coupon & promo code validation engine | Merged | 1 new passed | 2026-12-10 |
 | 22 | #93 | Suspicious price inflation & fake-discount detector | Merged | 2 new passed | 2026-12-10 |
+| 22 | #94 | Regional shipping & tax landed-cost estimator | Merged | 1 new passed | 2026-12-10 |
