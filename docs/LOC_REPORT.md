@@ -6,15 +6,15 @@ Excluded directories and files: `node_modules`, `.venv`, `dist`, `build`, `cover
 
 | Component | Target LOC | Current LOC |
 |---|---:|---:|
-| Frontend | 18,000 | 3,368 |
-| Backend | 18,000 | 5,385 |
-| AI/ML engine | 15,000 | 2,350 |
+| Frontend | 18,000 | 3,396 |
+| Backend | 18,000 | 5,423 |
+| AI/ML engine | 15,000 | 3,334 |
 | Data engineering | 10,000 | 772 |
 | Price intelligence | 10,000 | 0 |
 | User and admin systems | 8,000 | 0 |
-| Tests and automation | 9,000 | 2,121 |
+| Tests and automation | 9,000 | 2,559 |
 | Infrastructure | 5,000 | 590 |
-| Documentation and tooling | 7,000 | 554 |
-| **TOTAL** | **100,000** | **15,140** |
+| Documentation and tooling | 7,000 | 580 |
+| **TOTAL** | **100,000** | **16,654** |
 
-*Measured on `main` after PR #40 (`129ec0f`) across 233 tracked files via `python scripts/count_loc.py`.*
+*Measured on `main` after PR #50 (`079b4d5`) across 254 tracked files via `python scripts/count_loc.py`.*

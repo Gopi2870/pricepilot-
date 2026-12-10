@@ -1,6 +1,6 @@
 # PricePilot Implementation Roadmap
 
-## Completed Milestones (PRs #1 – #40)
+## Completed Milestones (PRs #1 – #50)
 
 - [x] **Phase 1: Repository Initialization and Architecture** — Monorepo, CI/CD, Docker, LOC counter.
 - [x] **Phase 2: Database, Backend Foundation, and Authentication** — 28 ORM models, Alembic, JWT + refresh rotation, RBAC, audit logs.
@@ -19,8 +19,9 @@
 
 - [x] **Phase 16: AI Price Prediction Engine** — 10/10 PRs merged (#31–#40): historical data prep, feature engineering, baselines, RF, XGBoost/GBT, seasonal decomposition, walk-forward evaluation, confidence calibration, retraining pipeline, and prediction APIs/UI.
 
-## Active & Upcoming Phases (17–19)
+- [x] **Phase 17: AI Shopping Assistant** — 10/10 PRs merged (#41–#50): agent contracts, NLU, budget parser, catalog retrieval, comparison reasoning, price timing advisor, multi-turn memory, explainable citations, safety guardrails, and AssistantPage UI.
 
-- [ ] **Phase 17: AI Shopping Assistant** *(Active: PRs #41–#50)* — Agent architecture, NLU, budget extraction, catalog search integration, comparison reasoning, price intelligence integration, multi-turn memory, citations, safety validation, and full assistant UI.
-- [ ] **Phase 18: Recommendation Engine** *(PRs #51–#60)* — Collaborative filtering, user preference profiling, budget optimization, evaluation metrics.
+## Active & Upcoming Phases (18–19)
+
+- [ ] **Phase 18: Recommendation Engine** *(Active: PRs #51–#60)* — User preference profiling, product embeddings, content-based & collaborative filtering, hybrid blending, budget optimization, MMR re-ranking, feedback loop, evaluation metrics, and production APIs/UI.
 - [ ] **Phase 19: Monetization and Affiliate Engine** *(PRs #61–#70)* — Stripe webhook verification, subscription lifecycle management, usage quotas, revenue analytics.
