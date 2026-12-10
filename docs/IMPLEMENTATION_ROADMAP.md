@@ -27,6 +27,8 @@
 
 - [x] **Phase 20: Data Engineering & Ingestion Pipelines** — 10/10 PRs merged (#71–#80): watermark scheduler, token-bucket rate limiter, streaming feed parser, multi-currency normalizer, data quality gates, DLQ, staged ETL pipeline, snapshot store, freshness monitor, and pipeline APIs.
 
-## Active Phase (21)
+- [x] **Phase 21: Frontend Intelligence Dashboards, User & Admin Experience** — 10/10 PRs merged (#81–#90): typed intelligence API client, personalized recommendations & budget optimizer UI, AI forecast confidence chart, comparison matrix, alert rule editor, user profile, admin pipelines & revenue consoles, and 404 recovery.
 
-- [ ] **Phase 21: Frontend Intelligence Dashboards, User & Admin Experience** *(Active: PRs #81–#90)* — Typed intelligence API client, personalized recommendations & budget optimizer UI, AI forecast confidence chart, comparison matrix, alert rule editor, user profile, admin pipelines & revenue consoles, and full regression.
+## Active Phase (22)
+
+- [ ] **Phase 22: Price Intelligence, Deal Verification & Production Hardening** *(Active: PRs #91–#100)* — Authorized coupon validation, price-spike fake-discount detection, regional landed-cost estimator, seller reputation scoring, deal ranking engine, weekly digest builder, security audit scanner, and Deal Intelligence v2 APIs.
