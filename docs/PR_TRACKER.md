@@ -59,3 +59,4 @@
 | 18 | #55 | Adaptive hybrid recommendation engine | Merged | 1 new passed | 2026-12-10 |
 | 18 | #56 | Budget & multi-item bundle optimization | Merged | 2 new passed | 2026-12-10 |
 | 18 | #57 | Personalized MMR re-ranking & factor attribution | Merged | 1 new passed | 2026-12-10 |
+| 18 | #58 | Feedback collection, CTR tracking & profile updates | Merged | 1 new passed | 2026-12-10 |
